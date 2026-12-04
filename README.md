@@ -634,6 +634,10 @@ The following are a range of published works:
 
 ### 2026
 
+* Wu, H., Weng, S., Imran, M. A., Buchanan, W. J., & Zhang, L. (2026). ReDAG: A Redactable and Generalizable DAG-based Distributed Ledger. IEEE Transactions on Network Science and Engineering.
+* Kasimatis, D., Politis, I., Pitropakis, N., Papadopoulos, P., & Buchanan, W. J. (2026). Decentralized Device Identity: PUF-Driven Soulbound Token Verification for IoT Supply Chain Security. IEEE Transactions on Consumer Electronics, 72(1), 332–341.
+* Saeed, U., Jan, S. U., Ahmad, J., Shah, S. A., Alshehri, M. S., Ghadi, Y. Y., Pitropakis, N., & Buchanan, W. J. (2026). Generative adversarial networks-enabled anomaly detection systems: A survey. Expert Systems with Applications, 296(B), 128978.
+* Turino, C., Buchanan, W. J., Lo, O., & Thümmler, C. (2026). PQC-LEO: An Evaluation Framework for Post-Quantum Cryptographic Algorithms. 2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA).
 * Gillot, O., Buchanan, W. J., & Turino, C. (2026, November 17-20). Testing TLS 1.3 PQC on constrained devices and microcontrollers [Paper presentation]. QSIoT 2026 (Workshop on Quantum-Safe and Intelligent Security for IoT and Cyber-Physical Systems), Newcastle. 
 * Yigit, Y., Buchanan, W. J., Tehrani, M. G., & Maglaras, L. (2026). Review of generative ai methods in cybersecurity. Internet of Things and Cyber-Physical Systems. https://doi.org/10.1016/j.iotcps.2026.04.001
 * Huma, Z. E., Jan, S. U., & Buchanan, W. J. (2026, May). Lightweight Online Meta-Learning for Intrusion Detection under Drift and Adversarial Attacks. In ICC 2026-IEEE International Conference on Communications (pp. 1-6). IEEE. https://doi.org/10.1109/ICC59461.2026.11587666
@@ -653,7 +657,6 @@ The following are a range of published works:
 
 
 ### 2025
-* Turino, C., Buchanan, W. J., Lo, O., & Thümmler, C. (2025, November). PQC-LEO: An Evaluation Framework for Post-Quantum Cryptographic Algorithms. In 2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA) (pp. 237-247). IEEE.
 * Fox, J., Buchanan, W. J., & Papadopoulos, P. (2025). Adversarial Robustness of Vision in Open Foundation Models. IEEE Access, 13, 216272-216289.
 * Kasimatis, D., Politis, I., Pitropakis, N., Papadopoulos, P., & Buchanan, W. J. (2025). Decentralised Device Identity: PUF‑Driven Soulbound Token Verification for IoT Supply Chain Security. IEEE Transactions on Consumer Electronics.
 * Jan, S. U., Ahmad, J., Buchanan, W. J., & Pitropakis, N. (2025). Enhancing IoT Security: A Meta-Learning Approach to Adversarial Robustness.
@@ -663,7 +666,6 @@ The following are a range of published works:
 * Korac, S., Moradpoor, N., Buchanan, W., Canberk, B., Maglaras, L., & Kioskli, K. (2025). Ransomware: Analysis and Evaluation of Live Forensic Techniques and the Impact on Linux-Based IoT Systems. 2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT) (pp. 507-514). IEEE. https://doi.org/10.1109/DCOSS-IoT65416.2025.00084
 * Faneela., Ahmad, J., Ghaleb, B., Khan, I. U., Buchanan, W. J., Jan, S. U., & Khan, M. S. (2025). Performance Evaluation of Threshold Signing Schemes in Cryptography. In F. Saeed, F. Mohammed, E. Mohammed, S. Basurra, & M. Al-Sarem (Eds.), Advances on Intelligent Computing and Data Science II (pp. 13-24). Springer. https://doi.org/10.1007/978-3-031-91351-8_2
 * Bakhsh, S. A., Ahmed, F., Almas Khan, M., Boulila, W., Aziz, A., Ghaleb, B., Buchanan, W. J., & Ahmad, J. (2025). A Secure Dockerized Architecture using IIoT Sensors Predicting Machine Health and Maintenance. In A. A. Abd El-Latif, M. A. ElAffendi, M. Ali AlShara, & Y. Maleh (Eds.), Proceedings of the Second International Conference on Cybersecurity, Cybercrimes, and Smart Emerging Technologies (CCSET 2023), Riyadh, Saudi Arabia, 5th–7th December, 2023. Taylor and Francis. https://doi.org/10.1201/9781003614197-19
-* Saeed, U., Jan, S. U., Ahmad, J., Shah, S. A., Alshehri, M. S., Ghadi, Y. Y., Pitropakis, N., & Buchanan, W. J. (2026). Generative Adversarial Networks-enabled Anomaly Detection Systems: A Survey. Expert Systems with Applications, 296(B), 128978. https://doi.org/10.1016/j.eswa.2025.128978
 * Patterson, J. C., Buchanan, W. J., & Turino, C. (2025). Energy Consumption Framework and Analysis of Post-Quantum Key-Generation on Embedded Devices. Journal of Cybersecurity and Privacy, 5(3), 42. https://doi.org/10.3390/jcp5030042
 * Buchanan, W. J., Gilchrist, J., Jaroucheh, Z., Timosenko, D., Ramchandani, N., & Ali, H. (2025, September 20-21). Privacy-aware White and Black List Searching for Fraud Analysis [Paper presentation]. 14th International Conference on Cryptography and Information Security, Copenhagen, Denmark. https://airccse.org/cscp.html
 * Buchanan, W. J., & Gilchrist, J. (2025, September 20-21). Anamorphic Cryptography using Baby-Step Giant-Step Recovery [Paper presentation]. 14th International Conference on Cryptography and Information Security, Copenhagen, Denmark. https://airccse.org/cscp.html
