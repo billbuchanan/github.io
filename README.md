@@ -634,26 +634,47 @@ The following are a range of published works:
 
 ### 2026
 
-* Wu, H., Weng, S., Imran, M. A., Buchanan, W. J., & Zhang, L. (2026). ReDAG: A Redactable and Generalizable DAG-based Distributed Ledger. IEEE Transactions on Network Science and Engineering.
-* Kasimatis, D., Politis, I., Pitropakis, N., Papadopoulos, P., & Buchanan, W. J. (2026). Decentralized Device Identity: PUF-Driven Soulbound Token Verification for IoT Supply Chain Security. IEEE Transactions on Consumer Electronics, 72(1), 332–341.
-* Saeed, U., Jan, S. U., Ahmad, J., Shah, S. A., Alshehri, M. S., Ghadi, Y. Y., Pitropakis, N., & Buchanan, W. J. (2026). Generative adversarial networks-enabled anomaly detection systems: A survey. Expert Systems with Applications, 296(B), 128978.
-* Turino, C., Buchanan, W. J., Lo, O., & Thümmler, C. (2026). PQC-LEO: An Evaluation Framework for Post-Quantum Cryptographic Algorithms. 2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA).
-* Gillot, O., Buchanan, W. J., & Turino, C. (2026, November 17-20). Testing TLS 1.3 PQC on constrained devices and microcontrollers [Paper presentation]. QSIoT 2026 (Workshop on Quantum-Safe and Intelligent Security for IoT and Cyber-Physical Systems), Newcastle. 
-* Yigit, Y., Buchanan, W. J., Tehrani, M. G., & Maglaras, L. (2026). Review of generative ai methods in cybersecurity. Internet of Things and Cyber-Physical Systems. https://doi.org/10.1016/j.iotcps.2026.04.001
-* Huma, Z. E., Jan, S. U., & Buchanan, W. J. (2026, May). Lightweight Online Meta-Learning for Intrusion Detection under Drift and Adversarial Attacks. In ICC 2026-IEEE International Conference on Communications (pp. 1-6). IEEE. https://doi.org/10.1109/ICC59461.2026.11587666
-* Papadopoulos P., Buchanan W. J., Lo O.,  Guide to Distributed Ledger Technology and Blockchain, Artech House Publishers. ISBN: 1685690238.
-* Faneela, F., Ghaleb, B., Ahmad, J., Al-Dubai, A. Y., Buchanan, W. J., & Jan, S. U. (2026, June). A Split-Trust Architecture for Confidential NLP Inference with CKKS Encryption. In 2026 International Wireless Communications and Mobile Computing (IWCMC) (pp. 1635-1640). IEEE. https://doi.org/10.1109/IWCMC69287.2026.11579855
-* Gillot, O., Buchanan, W. J., & Tehrani, M. G. (2026). Energy Consumption of Post-Quantum Cryptography on Constrained and General-Purpose Architectures. Cryptography, 10(4), 55. https://doi.org/10.3390/cryptography10040055 
-* Sayeed, S., Papadopoulos, P., Kasimatis, D., Pitropakis, N., Buchanan, W. J., Markakis, E. K., ... & Politis, I. (2026). A Secure and Auditable Distributed Data-Sharing Framework for Multi-Domain Systems. ICCK Transactions on Information Security and Cryptography, 2(3), 172-191.
-* Gunathilake, N. A., Al-Dubai, A., & Buchanan, W. J. (2026, July). Lightweight Cryptanalysis in Resource-Constrained Environments: A Systematic Review. In 2026 6th International Conference on Electrical, Computer and Energy Technologies (ICECET) (pp. 1-6). IEEE.
-* G. Tehrani, M., J. Buchanan, W., Sultanow, E., Houmani, M., H. Djaha Fodja, C., & Lemoudden, M. (2026, June). A Methodology for Analysing Coding Bugs for LLMs and SAST. In Computing Conference (pp. 666-684). Cham: Springer Nature Switzerland.
-* Khan, M. S., Pitropakis, N., Al-Dubai, A., Ahmad, J., Ghaleb, B., & Buchanan, W. J. (2026). Chaos-Based Quantum Image Encryption for Future Edge Computing and IoT Networks Security: Taxonomy, Review, and Future Directions. In Intelligent Transformative Technologies (pp. 249-283). Cham: Springer Nature Switzerland.
-* Rochford, P., Buchanan, W. J., Macfarlane, R., & Tehrani, M. (2026). Securely Scaling Autonomy: The Role of Cryptography in Future Unmanned Aircraft Systems (UASs). Cryptography, 10(2), 20. https://doi.org/10.3390/cryptography10020020
-* Sultanow, E., Tehrani, M., Dutta, S., Buchanan, W. J., & Khan, M. S. (2026). Defining Quantum Agents: Formal Foundations, Architectures, and NISQ-Era Prototypes. Quantum Reports, 8(1), 24.
-* Huma, Z. E., Jan, S. U., Ahmad, J., Buchanan, W., & Pitropakis, N. (2026). Adversarial Machine Learning in IoT Security: A Comprehensive Survey. ACM Computing Surveys, 58(8), 1-35.
-* Sultanow, E., Jeschke, A., Tfiha, A. D., Tehrani, M., & Buchanan, W. J. (2026). On Families of Elliptic Curves E p, q: y 2= x 3− pqx That Intersect the Same Line L a, b: y= abx of Rational Slope. AppliedMath, 6(1), 14.
-* Kasimatis, D., Buchanan, W. J., Papadopoulos, P., & Pitropakis, N. (2026). Secure communication and privacy-preserving techniques in edge intelligence. In Edge Intelligence (pp. 155-178). Syngress. https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044338297000012X
-* Faneela, B. G., Ahmad, J., Al-Dubai, A., Buchanan, W. J., Jan, S. U., & Khan, M. A. (2026). Privacy-Preserving Sentiment Analysis on Noisy Tweets Using CKKS-based Encrypted Inference.
+## Publications (2026)
+
+* Wu, H., Weng, S., Imran, M. A., Buchanan, W. J., & Zhang, L. (2026). ReDAG: A Redactable and Generalizable DAG-based Distributed Ledger. *IEEE Transactions on Network Science and Engineering*. Advance online publication. [DOI: 10.1109/TNSE.2026.3750769](https://doi.org/10.1109/TNSE.2026.3750769).
+
+* Kasimatis, D., Politis, I., Pitropakis, N., Papadopoulos, P., & Buchanan, W. J. (2026). Decentralized Device Identity: PUF-Driven Soulbound Token Verification for IoT Supply Chain Security. *IEEE Transactions on Consumer Electronics*, 72(1), 332–341. [DOI: 10.1109/TCE.2025.3642921](https://doi.org/10.1109/TCE.2025.3642921).
+
+* Saeed, U., Jan, S. U., Ahmad, J., Shah, S. A., Alshehri, M. S., Ghadi, Y. Y., Pitropakis, N., & Buchanan, W. J. (2026). Generative adversarial networks-enabled anomaly detection systems: A survey. *Expert Systems with Applications*, 296(B), 128978. [DOI: 10.1016/j.eswa.2025.128978](https://doi.org/10.1016/j.eswa.2025.128978).
+
+* Turino, C., Buchanan, W. J., Lo, O., & Thümmler, C. (2026). PQC-LEO: An Evaluation Framework for Post-Quantum Cryptographic Algorithms. *2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)*. [DOI: 10.1109/TPS-ISA67132.2025.00033](https://doi.org/10.1109/TPS-ISA67132.2025.00033).
+
+* Gillot, O., Buchanan, W. J., & Turino, C. (2026, November 17–20). Testing TLS 1.3 PQC on constrained devices and microcontrollers [Paper presentation]. *QSIoT 2026 (Workshop on Quantum-Safe and Intelligent Security for IoT and Cyber-Physical Systems)*, Newcastle, UK. [arXiv:2610.27766](https://arxiv.org/abs/2610.27766). [Preprint DOI: 10.48550/arXiv.2610.27766](https://doi.org/10.48550/arXiv.2610.27766).
+
+* Yigit, Y., Buchanan, W. J., Tehrani, M. G., & Maglaras, L. (2026). Review of generative AI methods in cybersecurity. *Internet of Things and Cyber-Physical Systems*. [DOI: 10.1016/j.iotcps.2026.04.001](https://doi.org/10.1016/j.iotcps.2026.04.001).
+
+* Huma, Z. E., Jan, S. U., & Buchanan, W. J. (2026, May). Lightweight Online Meta-Learning for Intrusion Detection under Drift and Adversarial Attacks. In *ICC 2026 – IEEE International Conference on Communications* (pp. 1–6). IEEE. [DOI: 10.1109/ICC59461.2026.11587666](https://doi.org/10.1109/ICC59461.2026.11587666).
+
+* Papadopoulos, P., Buchanan, W. J., & Lo, O. (2026). *A Technical Guide to Distributed Ledger Technology and Blockchain*. Artech House Publishers. ISBN-10: 1685690238; ISBN-13: 9781685690236. [Publication details](https://napier-repository.worktribe.com/output/5285300/a-technical-guide-to-distributed-ledger-technology-and-blockchain).
+
+* Faneela, F., Ghaleb, B., Ahmad, J., Al-Dubai, A. Y., Buchanan, W. J., & Jan, S. U. (2026, June). A Split-Trust Architecture for Confidential NLP Inference with CKKS Encryption. In *2026 International Wireless Communications and Mobile Computing (IWCMC)* (pp. 1635–1640). IEEE. [DOI: 10.1109/IWCMC69287.2026.11579855](https://doi.org/10.1109/IWCMC69287.2026.11579855).
+
+* Gillot, O., Buchanan, W. J., & Tehrani, M. G. (2026). Energy Consumption of Post-Quantum Cryptography on Constrained and General-Purpose Architectures. *Cryptography*, 10(4), 55. [DOI: 10.3390/cryptography10040055](https://doi.org/10.3390/cryptography10040055).
+
+* Sayeed, S., Papadopoulos, P., Kasimatis, D., Pitropakis, N., Buchanan, W. J., Markakis, E. K., ... & Politis, I. (2026). A Secure and Auditable Distributed Data-Sharing Framework for Multi-Domain Systems. *ICCK Transactions on Information Security and Cryptography*, 2(3), 172–191. [DOI: 10.62762/TISC.2026.917693](https://doi.org/10.62762/TISC.2026.917693).
+
+* Gunathilake, N. A., Al-Dubai, A., & Buchanan, W. J. (2026, July). Lightweight Cryptanalysis in Resource-Constrained Environments: A Systematic Review. In *2026 6th International Conference on Electrical, Computer and Energy Technologies (ICECET)* (pp. 1–6). IEEE. [DOI: 10.1109/ICECET65726.2026.11633086](https://doi.org/10.1109/ICECET65726.2026.11633086).
+
+* Tehrani, M. G., Buchanan, W. J., Sultanow, E., Houmani, M., Djaha Fodja, C. H., & Lemoudden, M. (2026, June). A Methodology for Analysing Coding Bugs for LLMs and SAST. In *Computing Conference* (pp. 666–684). Springer Nature Switzerland. [DOI: 10.1007/978-3-032-24807-7_42](https://doi.org/10.1007/978-3-032-24807-7_42).
+
+* Khan, M. S., Pitropakis, N., Al-Dubai, A., Ahmad, J., Ghaleb, B., & Buchanan, W. J. (2026). Chaos-Based Quantum Image Encryption for Future Edge Computing and IoT Networks Security: Taxonomy, Review, and Future Directions. In *Intelligent Transformative Technologies* (pp. 249–283). Springer Nature Switzerland. [DOI: 10.1007/978-3-032-02705-4_10](https://doi.org/10.1007/978-3-032-02705-4_10).
+
+* Rochford, P., Buchanan, W. J., Macfarlane, R., & Tehrani, M. (2026). Securely Scaling Autonomy: The Role of Cryptography in Future Unmanned Aircraft Systems (UASs). *Cryptography*, 10(2), 20. [DOI: 10.3390/cryptography10020020](https://doi.org/10.3390/cryptography10020020).
+
+* Sultanow, E., Tehrani, M., Dutta, S., Buchanan, W. J., & Khan, M. S. (2026). Defining Quantum Agents: Formal Foundations, Architectures, and NISQ-Era Prototypes. *Quantum Reports*, 8(1), 24. [DOI: 10.3390/quantum8010024](https://doi.org/10.3390/quantum8010024).
+
+* Huma, Z. E., Jan, S. U., Ahmad, J., Buchanan, W. J., & Pitropakis, N. (2026). Adversarial Machine Learning in IoT Security: A Comprehensive Survey. *ACM Computing Surveys*, 58(8), 1–35. [DOI: 10.1145/3785665](https://doi.org/10.1145/3785665).
+
+* Sultanow, E., Jeschke, A., Tfiha, A. D., Tehrani, M., & Buchanan, W. J. (2026). On Families of Elliptic Curves $E_{p,q}: y^2=x^3-pqx$ That Intersect the Same Line $L_{a,b}: y=\frac{a}{b}x$ of Rational Slope. *AppliedMath*, 6(1), 14. [DOI: 10.3390/appliedmath6010014](https://doi.org/10.3390/appliedmath6010014).
+
+* Kasimatis, D., Buchanan, W. J., Papadopoulos, P., & Pitropakis, N. (2026). Secure communication and privacy-preserving techniques in edge intelligence. In *Edge Intelligence* (pp. 155–178). Syngress. [DOI: 10.1016/B978-0-44-338297-0.00012-X](https://doi.org/10.1016/B978-0-44-338297-0.00012-X).
+
+* Faneela, F., Ghaleb, B., Ahmad, J., Al-Dubai, A., Buchanan, W. J., Jan, S. U., & Khan, M. A. (2026). Privacy-Preserving Sentiment Analysis on Noisy Tweets Using CKKS-based Encrypted Inference. *Procedia Computer Science*, 292, 4540–4549. [DOI: 10.1016/j.procs.2026.10.024](https://doi.org/10.1016/j.procs.2026.10.024).
 
 
 ### 2025
