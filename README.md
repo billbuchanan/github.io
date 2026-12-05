@@ -634,8 +634,6 @@ The following are a range of published works:
 
 ### 2026
 
-## Publications (2026)
-
 * Wu, H., Weng, S., Imran, M. A., Buchanan, W. J., & Zhang, L. (2026). ReDAG: A Redactable and Generalizable DAG-based Distributed Ledger. *IEEE Transactions on Network Science and Engineering*. Advance online publication. [DOI: 10.1109/TNSE.2026.3750769](https://doi.org/10.1109/TNSE.2026.3750769).
 
 * Kasimatis, D., Politis, I., Pitropakis, N., Papadopoulos, P., & Buchanan, W. J. (2026). Decentralized Device Identity: PUF-Driven Soulbound Token Verification for IoT Supply Chain Security. *IEEE Transactions on Consumer Electronics*, 72(1), 332–341. [DOI: 10.1109/TCE.2025.3642921](https://doi.org/10.1109/TCE.2025.3642921).
